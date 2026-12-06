@@ -3,6 +3,13 @@
 ## Project Overview
 This project focuses on exploring and preparing the Sample Superstore dataset using Python. It uses Pandas for data analysis and Scikit-learn for splitting the dataset into training and testing sets.
 
+## Dataset Information
+#### Dataset: Superstore Dataset Final
+#### Source: Kaggle
+#### Dataset Link: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+
+### The Superstore dataset contains information about retail orders, customers, products, sales, discounts and profits.
+
 ## Technologies Used
 - Python
 - Pandas
